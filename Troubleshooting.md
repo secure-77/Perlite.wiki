@@ -1,7 +1,7 @@
 
-# Troubleshooting
 here you can find some general tips if you have problems to get perlite running
-## Rebuild and pull the latest images
+
+# Rebuild and pull the latest images
 sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
 
 1. stop all perlite containers
@@ -13,7 +13,7 @@ sometimes (mainly after a new release) docker compose will not recognize that th
 `run docker-compose build --no-cache`
 4. run `docker-compose up` 
 
-## Check if you can access perlite from the Host
+# Check if you can access perlite from the Host
 1. Check if the port (default 80) is open on you host with `ss -tunlp`, you should see a line like this:
 ```bash
 tcp          LISTEN             0           511          [::]:80             [::]:*
@@ -25,12 +25,12 @@ tcp          LISTEN             0           511          [::]:80             [::
 3. if you have choosen another port in the docker-compose file, make sure your browser can access it, chrome and firefox have some default blocking for higher ports, which you need to allow first. Default blocked ports for chome:(https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/net/base/port_util.cc)
 
 
-## Check your Nginx Config
+# Check your Nginx Config
 1. make sure there is only the perlite.conf in the Perlite/web/config directory if you build the perlite_web image, you can proof, that there is only one nginx config with `docker exec perlite_web ls -la '/etc/nginx/conf.d'` after the container is running
 2. If you have trouble with your own config, try the provided perlite config first
 
 
-## Check the output for errors
+# Check the output for errors
 
 1. Run `docker-compose up` (wihtout the -d) to see the output on your command line, the output of the first start should look something like this
 ```bash
@@ -64,7 +64,7 @@ perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker process 20
 ```
 2. If you have some warnings or errors in your output, google them.
 
-## Nothing of this works, what can I do?
+# Nothing of this works, what can I do?
 
 1. Take a look at some recent issues, maybe:
 - Config and Browser Port Problem: https://github.com/secure-77/Perlite/issues/50
