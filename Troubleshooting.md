@@ -1,0 +1,76 @@
+
+# Troubleshooting
+here you can find some general tips if you have problems to get perlite running
+## Rebuild and pull the latest images
+sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
+
+1. stop all perlite containers
+`docker-compose down`
+2. delete all perlite images:
+`docker image rm sec77/perlite_web:stable`
+`docker image rm sec77/perlite:latest`
+3. build the images without cache
+`run docker-compose build --no-cache`
+4. run `docker-compose up` 
+
+## Check if you can access perlite from the Host
+1. Check if the port (default 80) is open on you host with `ss -tunlp`, you should see a line like this:
+```bash
+tcp          LISTEN             0           511          [::]:80             [::]:*
+```
+
+2. if the port is open, check if you can access the site from your host via curl:
+`curl 127.0.0.1:80` this should give you the html source of perlite
+
+3. if you have choosen another port in the docker-compose file, make sure your browser can access it, chrome and firefox have some default blocking for higher ports, which you need to allow first. Default blocked ports for chome:(https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/net/base/port_util.cc)
+
+
+## Check your Nginx Config
+1. make sure there is only the perlite.conf in the Perlite/web/config directory if you build the perlite_web image, you can proof, that there is only one nginx config with `docker exec perlite_web ls -la '/etc/nginx/conf.d'` after the container is running
+2. If you have trouble with your own config, try the provided perlite config first
+
+
+## Check the output for errors
+
+1. Run `docker-compose up` (wihtout the -d) to see the output on your command line, the output of the first start should look something like this
+```bash
+[+] Running 20/21
+ ⠿ web Warning                                                                                                                                                                            1.6s
+ ⠿ perlite Pulled 
+[...snip...]
+[+] Building 7.6s (9/9) FINISHED
+[...snip...]
+[+] Running 3/3
+ ⠿ Network perlite_default  Created                                                                                                                                                       
+ ⠿ Container perlite        Created                                                                                                                                                       
+ ⠿ Container perlite_web    Created   
+Attaching to perlite, perlite_web
+perlite      | [11-Jan-2023 07:50:27] NOTICE: fpm is running, pid 1
+perlite      | [11-Jan-2023 07:50:27] NOTICE: ready to handle connections
+perlite_web  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+perlite_web  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+perlite_web  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+perlite_web  | 10-listen-on-ipv6-by-default.sh: info: /etc/nginx/conf.d/default.conf is not a file or does not exist
+perlite_web  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+perlite_web  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+perlite_web  | /docker-entrypoint.sh: Configuration complete; ready for start up
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: using the "epoll" event method
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: nginx/1.22.1
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: built by gcc 10.2.1 20210110 (Debian 10.2.1-6)
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: OS: Linux 5.15.0-57-generic
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker processes
+perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker process 20
+```
+2. If you have some warnings or errors in your output, google them.
+
+## Nothing of this works, what can I do?
+
+1. Take a look at some recent issues, maybe:
+- Config and Browser Port Problem: https://github.com/secure-77/Perlite/issues/50
+- Docker-compose Version: https://github.com/secure-77/Perlite/issues/49
+2. Join the Discord, search and/or ask in the help channel: https://discord.gg/pkJ347ssWT
+3. Create an issue on github
+
+
+
