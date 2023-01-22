@@ -13,7 +13,7 @@ Yes, but this need to be done by your webserver (nginx). for example you can use
 No, at the moment there is no file or folder specific protection implemented in Perlite.
 
 # Can I use plain HTML in Perlite
-Yes, If you want to use raw html you need to disable the save mode in the content.php
+Yes, If you want to use raw html you need to disable the safe mode in the content.php
 `$Parsedown->setSafeMode(false);`
 
 # Why is only perlite and not also perlite_web on docker hub
