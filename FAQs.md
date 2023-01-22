@@ -1,13 +1,13 @@
 # Can I use TLS with Perlite
 Yes, there are diffrent ways to do this. One way is to simply add the TLS settings in Nginx config of Perlite. If you use Docker, you can do this in the [perlite.conf](https://github.com/secure-77/Perlite/blob/main/web/config/perlite.conf) (make sure the rebuild the image after chaning this file). You also need to adjust the [Dockerfile](https://github.com/secure-77/Perlite/blob/main/web/Dockerfile) to copy your certificates into your image. Another way is to setup a reverse proxy to handle the SSL offloading. 
 Some resources:
-- https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04
-- https://faun.pub/setting-up-ssl-certificates-for-nginx-in-docker-environ-e7eec5ebb418
+- [TLS in nginx on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04)
+- [certificates for nginx in docker](https://faun.pub/setting-up-ssl-certificates-for-nginx-in-docker-environ-e7eec5ebb418)
 
 # Can I password protect Perlite
 Yes, but this need to be done by your webserver (nginx). for example you can use Basic Authentication or Mutal (Client Certificate) Authentication.
-- https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/
-- https://medium.com/@joelvivek/mutual-ssl-over-nginx-e45cab2e89e2
+- [http basic authentication](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/)
+- [mutual ssl over nginx](https://medium.com/@joelvivek/mutual-ssl-over-nginx-e45cab2e89e2)
 
 # Can I (password) protect specific files or folders in Perlite
 No, at the moment there is no file or folder specific protection implemented in Perlite.
