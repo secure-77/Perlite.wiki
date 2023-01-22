@@ -1,0 +1,20 @@
+# Can I use TLS with Perlite
+Yes, there are diffrent ways to do this. One way is to simply add the TLS settings in Nginx config of Perlite. If you use Docker, you can do this in the [perlite.conf](https://github.com/secure-77/Perlite/blob/main/web/config/perlite.conf) (make sure the rebuild the image after chaning this file). You also need to adjust the [Dockerfile](https://github.com/secure-77/Perlite/blob/main/web/Dockerfile) to copy your certificates into your image. Another way is to setup a reverse proxy to handle the SSL offloading. 
+Some resources:
+- https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04
+- https://faun.pub/setting-up-ssl-certificates-for-nginx-in-docker-environ-e7eec5ebb418
+
+# Can I password protect Perlite
+Yes, but this need to be done by your webserver (nginx). for example you can use Basic Authentication or Mutal (Client Certificate) Authentication.
+- https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/
+- https://medium.com/@joelvivek/mutual-ssl-over-nginx-e45cab2e89e2
+
+# Can I (password) protect specific files or folders in Perlite
+No, at the moment there is no file or folder specific protection implemented in Perlite.
+
+# Can I use plain HTML in Perlite
+Yes, If you want to use raw html you need to disable the save mode in the content.php
+`$Parsedown->setSafeMode(false);`
+
+# Why is only perlite and not also perlite_web on docker hub
+This is because perlite_web is just a default Nginx image that is created when you run docker-compose for the first time. The reason why this is not maintained on docker-hub from my side is: this way you can always use the latest official Nginx image without having to wait for a new perlite image from my side.
