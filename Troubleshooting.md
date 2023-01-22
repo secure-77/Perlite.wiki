@@ -77,7 +77,7 @@ perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker process 20
 1. Take a look at some recent issues, maybe:
 - [Config and Browser Port Problem](https://github.com/secure-77/Perlite/issues/50)
 - [Docker-compose Version](https://github.com/secure-77/Perlite/issues/49)
-2. [Join the Discord](https://discord.gg/pkJ347ssWT) search and/or ask in the help channel: 
+2. [Join Perlite Discord](https://discord.gg/pkJ347ssWT) and use the search or ask in the help channel
 3. Create an [issue](https://github.com/secure-77/Perlite/issues/new/choose) on github
 
 
