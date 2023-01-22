@@ -2,11 +2,11 @@
 here you can find some general tips if you have problems to get perlite running
 
 # Links to other files are not working
-You need to change the default link format from perlite and after this you need to rebuild your links! Check https://github.com/secure-77/Perlite#required-obsidian-options
-For rebuilding all of you links you can try using this plugin: https://github.com/ozntel/obsidian-link-converter (make a backup or you notes!)
+You need to change the default link format from perlite and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite#required-obsidian-options)
+For rebuilding all of you links you can try using this plugin: [obsidian link converter](https://github.com/ozntel/obsidian-link-converter) (make a backup or you notes!)
 
 # The graph is not visible
-You need an extra plugin to get the metadata.json, check https://github.com/secure-77/Perlite#graph
+You need an extra plugin to get the metadata.json, check [graph section](https://github.com/secure-77/Perlite#graph)
 also make sure the metadata.json resists in the root directory of you vault
 
 # Rebuild and pull the latest images
@@ -30,7 +30,7 @@ tcp          LISTEN             0           511          [::]:80             [::
 2. if the port is open, check if you can access the site from your host via curl:
 `curl 127.0.0.1:80` this should give you the html source of perlite
 
-3. if you have choosen another port in the docker-compose file, make sure your browser can access it, chrome and firefox have some default blocking for higher ports, which you need to allow first. Default blocked ports for chome:(https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/net/base/port_util.cc)
+3. if you have choosen another port in the docker-compose file, make sure your browser can access it, chrome and firefox have some default blocking for higher ports, which you need to allow first. [Default blocked ports in chome](https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/net/base/port_util.cc)
 
 
 # Check your Nginx Config
@@ -75,10 +75,10 @@ perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker process 20
 # Nothing of this works, what can I do?
 
 1. Take a look at some recent issues, maybe:
-- Config and Browser Port Problem: https://github.com/secure-77/Perlite/issues/50
-- Docker-compose Version: https://github.com/secure-77/Perlite/issues/49
-2. Join the Discord, search and/or ask in the help channel: https://discord.gg/pkJ347ssWT
-3. Create an issue on github
+- [Config and Browser Port Problem](https://github.com/secure-77/Perlite/issues/50)
+- [Docker-compose Version](https://github.com/secure-77/Perlite/issues/49)
+2. [Join the Discord](https://discord.gg/pkJ347ssWT) search and/or ask in the help channel: 
+3. Create an [issue](https://github.com/secure-77/Perlite/issues/new/choose) on github
 
 
 
