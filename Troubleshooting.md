@@ -1,6 +1,14 @@
 
 here you can find some general tips if you have problems to get perlite running
 
+# Links to other files are not working
+You need to change the default link format from perlite and after this you need to rebuild your links! Check https://github.com/secure-77/Perlite#required-obsidian-options
+For rebuilding all of you links you can try using this plugin: https://github.com/ozntel/obsidian-link-converter (make a backup or you notes!)
+
+# The graph is not visible
+You need an extra plugin to get the metadata.json, check https://github.com/secure-77/Perlite#graph
+also make sure the metadata.json resists in the root directory of you vault
+
 # Rebuild and pull the latest images
 sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
 
