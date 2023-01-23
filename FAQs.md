@@ -17,4 +17,4 @@ Yes, If you want to use raw html you need to disable the safe mode in the conten
 `$Parsedown->setSafeMode(false);`
 
 # Why is only perlite and not also perlite_web on docker hub
-This is because perlite_web is just a default Nginx image that is created when you run docker-compose for the first time. The reason why this is not maintained on docker-hub from my side is: this way you can always use the latest official Nginx image without having to wait for a new Perlite image from my side.
+Because perlite_web is just a default Nginx image that is created when you run docker-compose for the first time. The reason why this is not maintained on docker-hub: this way you can always use the latest official Nginx image without having to wait for a new Perlite image from my side.
