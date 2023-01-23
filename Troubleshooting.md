@@ -1,9 +1,9 @@
 
-here you can find some general tips if you have problems to get perlite running
+here you can find some general tips if you have problems to get Perlite running
 
 # Links to other files are not working
-You need to change the default link format from perlite and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite#required-obsidian-options)
-For rebuilding all of you links you can try using this plugin: [obsidian link converter](https://github.com/ozntel/obsidian-link-converter) (make a backup or you notes!)
+You need to change the default link format from Perlite and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite#required-obsidian-options)
+For rebuilding all of you links you can try using this plugin: [obsidian link converter](https://github.com/ozntel/obsidian-link-converter) (make a backup of you notes!)
 
 # The graph is not visible
 You need an extra plugin to get the metadata.json, check [graph section](https://github.com/secure-77/Perlite#graph)
@@ -12,23 +12,23 @@ also make sure the metadata.json resists in the root directory of you vault
 # Rebuild and pull the latest images
 sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
 
-1. stop all perlite containers
+1. stop all Perlite containers
 `docker-compose down`
-2. delete all perlite images:
+2. delete all Perlite images:
 `docker image rm sec77/perlite_web:stable`
 `docker image rm sec77/perlite:latest`
 3. build the images without cache
 `run docker-compose build --no-cache`
 4. run `docker-compose up` 
 
-# Check if you can access perlite from the Host
+# Check if you can access Perlite from the Host
 1. Check if the port (default 80) is open on you host with `ss -tunlp`, you should see a line like this:
 ```bash
 tcp          LISTEN             0           511          [::]:80             [::]:*
 ```
 
 2. if the port is open, check if you can access the site from your host via curl:
-`curl 127.0.0.1:80` this should give you the html source of perlite
+`curl 127.0.0.1:80` this should give you the html source of Perlite 
 
 3. if you have choosen another port in the docker-compose file, make sure your browser can access it, chrome and firefox have some default blocking for higher ports, which you need to allow first. [Default blocked ports in chome](https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/net/base/port_util.cc)
 
@@ -40,7 +40,7 @@ tcp          LISTEN             0           511          [::]:80             [::
 
 # Check the output for errors
 
-1. Run `docker-compose up` (wihtout the -d) to see the output on your command line, the output of the first start should look something like this
+1. Run `docker-compose up` (without the -d) to see the output on your command line, the output of the first start should look something like this
 ```bash
 [+] Running 20/21
  ⠿ web Warning                                                                                                                                                                            1.6s
