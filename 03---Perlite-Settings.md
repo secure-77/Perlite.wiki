@@ -11,9 +11,6 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 There are some Perlite specific Settings which you can adjust.
 
 
-
-
-
 Define these either in your docker-compose file or in your php fpm config file or via the source code
 
 - define the starting point (root path/folder) of you notes via the variable `NOTES_PATH` or in the helper.php via `$rootDir`
