@@ -8,17 +8,20 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 
 # Optional (Backend) Settings
 
-There are some Perlite specific Settings which you can adjust
+There are some Perlite specific Settings which you can adjust.
 
-Define these either in your docker-compose file or in your php fpm config file:
 
-- define the starting point (root path/folder) of you notes via the variable `NOTES_PATH`
-- define the excluded folders via the environment variable `HIDE_FOLDERS`
+
+
+
+Define these either in your docker-compose file or in your php fpm config file or via the source code
+
+- define the starting point (root path/folder) of you notes via the variable `NOTES_PATH` or in the helper.php via `$rootDir`
+- define the excluded folders via the environment variable `HIDE_FOLDERS` or `$hideFolders` in the helper.php (Folders and files starting with a "." (dot) are exclude by default)
 - define if you want to use "simple" or markdown line breaks via `LINE_BREAKS`
 
-Define these settings in the source files:
+Define these settings via the source files only:
 
-- define the starting point (root path/folder) of you notes in the helper.php via `$rootDir`
 - allow the use of raw html (unsafe) via `$Parsedown->setSafeMode(false);` in the content.php
 - set the Starpage (Home) of perlite via `$index = 'README';` in the helper.php AND  `const homeFile = "README";` in the perlite.js 
 - change the "about page" via `$about = '.about';` in the helper.php
