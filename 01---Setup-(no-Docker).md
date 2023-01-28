@@ -26,3 +26,5 @@ also make sure you have installed the necessary PHP modules
 - PHP module **yaml_parse** for the metadata (apt install php-yaml)
 
 also check the [required Perlite Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
+
+you can also follow this tutorial for a step by step solution: https://blog.nihilism.network/servers/perlite/
