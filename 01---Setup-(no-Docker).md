@@ -25,3 +25,4 @@ also make sure you have installed the necessary PHP modules
 - PHP module **mb_strings** for the parsedown (apt install php-mbstring)
 - PHP module **yaml_parse** for the metadata (apt install php-yaml)
 
+also check the [required Perlite Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
