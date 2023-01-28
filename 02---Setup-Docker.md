@@ -7,6 +7,8 @@ run docker composer
 docker-compose up -d
 ```
 
+also check the [required Perlite Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
+
 docker-compose will use the latest prebuild perlite image from docker hub (includes the php-fpm engine) and build your own nginx images called perlite_web.
 
 If you have any problems to get the latest correct docker image (for example you already pulled the latest tag sometime ago) run this command to delete any older image:
