@@ -25,10 +25,3 @@ also make sure you have installed the necessary PHP modules
 - PHP module **mb_strings** for the parsedown (apt install php-mbstring)
 - PHP module **yaml_parse** for the metadata (apt install php-yaml)
 
-# Required Obsidian Options
-For links to other obisidian files: 
-
-You need to set `Files & Links` in the options from `New link format` to `Relative path to file`
-![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
-
-> :warning: You must recreate the image links to take effect, you can use a [Plugin](https://github.com/ozntel/obsidian-link-converter) for this!
