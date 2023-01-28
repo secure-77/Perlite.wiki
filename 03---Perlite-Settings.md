@@ -1,4 +1,4 @@
-# Required Settings
+# Required Obsidian Settings
 For links to other obisidian files: 
 
 You need to set `Files & Links` in the options from `New link format` to `Relative path to file`
@@ -6,7 +6,7 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 
 > :warning: You must recreate the image links to take effect, you can use a [Plugin](https://github.com/ozntel/obsidian-link-converter) for this!
 
-# Optional Settings
+# Optional (Backend) Settings
 
 There are some Perlite specific Settings which you can adjust
 
@@ -23,5 +23,10 @@ Define these settings in the source files:
 - set the Starpage (Home) of perlite via `$index = 'README';` in the helper.php AND  `const homeFile = "README";` in the perlite.js 
 - change the "about page" via `$about = '.about';` in the helper.php
 
+# Perlite Frontend Settings
 
+You can change some settings of the Perlite Frontend, these settings will be stored in your Browser Storage
+![image](https://user-images.githubusercontent.com/31564517/215287457-b294bb82-7a6c-4ca7-b014-fd90fe6672c0.png)
+
+![image](https://user-images.githubusercontent.com/31564517/215287370-697e024f-64a1-48aa-8fcf-ce447bfeb4ff.png)
 
