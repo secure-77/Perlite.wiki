@@ -2,7 +2,7 @@ In your vault, there must be the `.obsidian` folder with the subfolder `themes`,
 
 In Perlite you can change the Theme via the settings:
 
-![image](https://user-images.githubusercontent.com/31564517/215287347-9e29e865-b2cc-40ab-b794-58805ab25ed7.png)
+![image](https://user-images.githubusercontent.com/31564517/215287457-b294bb82-7a6c-4ca7-b014-fd90fe6672c0.png)
 
 ![image](https://user-images.githubusercontent.com/31564517/215287370-697e024f-64a1-48aa-8fcf-ce447bfeb4ff.png)
 
