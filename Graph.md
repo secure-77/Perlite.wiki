@@ -14,5 +14,6 @@ There are some Frontend Options for the Graph available
 
 ![image](https://user-images.githubusercontent.com/31564517/215287765-153e5f57-2d90-4d61-a15e-a3d912aac49c.png)
 
-If you have a lots of Nodes the global Graph will take some time to load, you may want to turn of the "Orphans" Setting to speed this up.
+> 📔  If you have a lots of Nodes the global Graph will take some time to load, you may want to turn of the "Orphans" Setting to speed this up.
+
  
