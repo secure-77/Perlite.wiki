@@ -31,14 +31,7 @@ docker-compose --file docker-compose-dev.yml up -d
 ```
 
 
-## Settings
-
-in the docker-compose.yml 
-- define the starting point (root path/folder) of you notes via the environment variable `NOTES_PATH`
-- define the exluded folders via the environment variable `HIDE_FOLDERS`
-- define the path from your host to the container via the `VOLUME`
-- define if you want to use "simple" or markdown line breaks via `LINE_BREAKS`
-
+## Example
 for example use this to mount you local folder `/home/user/myNotes` to your container and set the root folder 
 
 ```yml
