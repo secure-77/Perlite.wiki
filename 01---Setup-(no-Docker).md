@@ -22,8 +22,8 @@ to your  `/etc/php/7.4/fpm/pool.d/perlite.conf`
 
 also make sure you have installed the necessary PHP modules
 
-- PHP module mb_strings for the parsedown (apt install php-mbstring)
-- PHP module yaml_parse for the metadata (apt install php-yaml)
+- PHP module **mb_strings** for the parsedown (apt install php-mbstring)
+- PHP module **yaml_parse** for the metadata (apt install php-yaml)
 
 # Required Obsidian Options
 For links to other obisidian files: 
