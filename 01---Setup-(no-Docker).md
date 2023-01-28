@@ -15,12 +15,13 @@ env[NOTES_PATH] = MyVault
 
 to your  `/etc/php/7.4/fpm/pool.d/perlite.conf`
 
-also make sure you have installed the necessary PHP modules:
-
 ## Server Requirements
 
 - NGINX or Apache
 - PHP 7.4 or 8.1
+
+also make sure you have installed the necessary PHP modules
+
 - PHP module mb_strings for the parsedown (apt install php-mbstring)
 - PHP module yaml_parse for the metadata (apt install php-yaml)
 
