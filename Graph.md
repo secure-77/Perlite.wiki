@@ -1,3 +1,4 @@
+# Graph Setup
 To enable the Graph you need to install the plugin [Metadata Extractor](https://github.com/kometenstaub/metadata-extractor), you can install it via the build in Community Plugin Browser
 
 - Make sure to turn on the plugin
@@ -7,3 +8,11 @@ To enable the Graph you need to install the plugin [Metadata Extractor](https://
 ![Plugin Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/plugin_options.png "Plugin Options")
 
 You can read more about how the graph is working on my blog post: https://secure77.de/perlite/
+
+# Options
+There are some Frontend Options for the Graph available
+
+![image](https://user-images.githubusercontent.com/31564517/215287765-153e5f57-2d90-4d61-a15e-a3d912aac49c.png)
+
+If you have a lots of Nodes the global Graph will take some time to load, you may want to turn of the "Orphans" Setting to speed this up.
+ 
