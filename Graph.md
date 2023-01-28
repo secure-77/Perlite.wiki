@@ -10,7 +10,9 @@ To enable the Graph you need to install the plugin [Metadata Extractor](https://
 You can read more about how the graph is working on my blog post: https://secure77.de/perlite/
 
 # Options
-There are some Frontend Options for the Graph available
+The Graph is implemented with vis.js, so there are many options you can play on with, you can adjust them via the `options` object in the perlite.js
+
+There are also some Frontend Options for the Graph available:
 
 ![image](https://user-images.githubusercontent.com/31564517/215287765-153e5f57-2d90-4d61-a15e-a3d912aac49c.png)
 
