@@ -5,6 +5,7 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 ![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
 
 > :warning: You must recreate the image links to take effect, you can use a [Plugin](https://github.com/ozntel/obsidian-link-converter) for this!
+> Take also care that scaling for images is not yet supported, so you links should look like [[pathToFile|Custom Naming]] or just [[pathToFile]]
 
 # Optional (Backend) Settings
 
