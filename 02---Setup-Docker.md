@@ -7,7 +7,8 @@ run docker composer
 docker-compose up -d
 ```
 
-also check the [required Perlite Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
+- also follow the [required Obsidian Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
+- and [Graph Setup](https://github.com/secure-77/Perlite/wiki/Graph)
 
 docker-compose will use the latest prebuild perlite image from docker hub (includes the php-fpm engine) and build your own nginx images called perlite_web.
 
