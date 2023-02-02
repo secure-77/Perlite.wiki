@@ -2,11 +2,11 @@
 here you can find some general tips if you have problems to get Perlite running
 
 # Links to other files are not working
-You need to change the default link format from Perlite and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite#required-obsidian-options)
-For rebuilding all of you links you can try using this plugin: [obsidian link converter](https://github.com/ozntel/obsidian-link-converter) (make a backup of you notes!)
+You need to change the default link format from Perlite and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-obsidian-settings)
+
 
 # The graph is not visible
-You need an extra plugin to get the metadata.json, check [graph section](https://github.com/secure-77/Perlite#graph)
+You need an extra plugin to get the metadata.json, check [graph section](https://github.com/secure-77/Perlite/wiki/Graph)
 also make sure the metadata.json resists in the root directory of you vault
 
 # Rebuild and pull the latest images
