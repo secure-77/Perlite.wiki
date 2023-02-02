@@ -6,6 +6,8 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 
 > :warning: This options only applies for new created links, so you need to fix already existing links in you files.
 
+<br>
+
 ## Fix already created links
 
 You can use a [obsidian-link-converter](https://github.com/ozntel/obsidian-link-converter) for this.
@@ -22,6 +24,8 @@ Unfortunately you need to do this one time for every file with internal links
 If you have a link, which points to a file in another folder, the link should look something like this
 
 ![image](https://user-images.githubusercontent.com/31564517/216269483-6e7d9378-0bbc-473c-b0e1-20109cf58d7a.png)
+
+<br>
 
 
 # Optional (Backend) Settings
@@ -40,6 +44,8 @@ Define these settings via the source files only:
 - allow the use of raw html (unsafe) via `$Parsedown->setSafeMode(false);` in the content.php
 - set the Starpage (Home) of perlite via `$index = 'README';` in the helper.php AND  `const homeFile = "README";` in the perlite.js 
 - change the "about page" via `$about = '.about';` in the helper.php
+
+<br>
 
 # Perlite Frontend Settings
 
