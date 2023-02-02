@@ -4,7 +4,7 @@
 You need to set `Files & Links` in the options from `New link format` to `Relative path to file`
 ![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
 
-> :warning: This options only applies for new created links, so you need to fix already existing links in you files.
+> :warning: This options only applies for new created links, so you need to fix already existing links in your files.
 
 <br>
 
