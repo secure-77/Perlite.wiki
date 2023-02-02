@@ -15,6 +15,13 @@ env[NOTES_PATH] = MyVault
 
 to your  `/etc/php/7.4/fpm/pool.d/perlite.conf`
 
+- you can also follow this tutorial for a step by step solution: https://blog.nihilism.network/servers/perlite/
+- also follow the [required Obsidian Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
+- and [Graph Setup](https://github.com/secure-77/Perlite/wiki/Graph)
+
+<br>
+
+
 ## Server Requirements
 
 - NGINX or Apache
@@ -25,6 +32,6 @@ also make sure you have installed the necessary PHP modules
 - PHP module **mb_strings** for the parsedown (apt install php-mbstring)
 - PHP module **yaml_parse** for the metadata (apt install php-yaml)
 
-also check the [required Perlite Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
 
-you can also follow this tutorial for a step by step solution: https://blog.nihilism.network/servers/perlite/
+
+
