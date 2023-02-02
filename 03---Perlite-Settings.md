@@ -1,11 +1,28 @@
 # Required Obsidian Settings
-For links to other obisidian files: 
+## Internal Links
 
 You need to set `Files & Links` in the options from `New link format` to `Relative path to file`
 ![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
 
-> :warning: You must recreate the image links to take effect, you can use a [Plugin](https://github.com/ozntel/obsidian-link-converter) for this!
-> Take also care that scaling for images is not yet supported, so you links should look like [[pathToFile|Custom Naming]] or just [[pathToFile]]
+> :warning: This options only applies for new created links, so you need to fix already existing links in you files.
+
+## Fix already created links
+
+You can use a [obsidian-link-converter](https://github.com/ozntel/obsidian-link-converter) for this.
+After installation, change the "Converted Link Format" to "Relative Path" in the Plugin options
+
+![image](https://user-images.githubusercontent.com/31564517/216268602-c9c6fef2-e618-4908-a815-f6d25c819851.png)
+
+Then you can use the context menu on you markdown files and choose "All Links to Relative Path"
+
+![image](https://user-images.githubusercontent.com/31564517/216268785-004616bc-d327-438f-8d3a-0013f53190d0.png)
+
+Unfortunately you need to do this one time for every file with internal links
+
+If you have a link, which points to a file in another folder, the link should look something like this
+
+![image](https://user-images.githubusercontent.com/31564517/216269483-6e7d9378-0bbc-473c-b0e1-20109cf58d7a.png)
+
 
 # Optional (Backend) Settings
 
