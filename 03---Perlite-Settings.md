@@ -6,7 +6,7 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 
 > :warning: This options only applies for new created links, so you need to fix already existing links in your files.
 
-# Wikilinks
+## Wikilinks
 
 for internal links (like to other files or images) only Wikilinks are supported, so make sure that you have turned this option on (default)
 ![image](https://user-images.githubusercontent.com/31564517/226146215-b3253b35-2e4d-4711-9b03-4bc4b638e8d3.png)
