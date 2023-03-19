@@ -6,6 +6,8 @@ You need to set `Files & Links` in the options from `New link format` to `Relati
 
 > :warning: This options only applies for new created links, so you need to fix already existing links in your files.
 
+<br>
+
 ## Wikilinks
 
 for internal links (like to other files or images) only Wikilinks are supported, so make sure that you have turned this option on (default)
