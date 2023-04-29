@@ -46,8 +46,11 @@ Define these either in your docker-compose file or in your php fpm config file o
 - define the starting point (root path/folder) of you notes via the variable `NOTES_PATH` or in the helper.php via `$rootDir`
 - define the excluded folders via the environment variable `HIDE_FOLDERS` or `$hideFolders` in the helper.php (Folders and files starting with a "." (dot) are exclude by default)
 - define if you want to use "simple" or markdown line breaks via `LINE_BREAKS`
+- set `DISABLE_POP_HOVER` = true, if you want to disable the pop up on hover over internal links per default
+- set `SHOW_TOC` = true, if you want to show the table of contents (outline) per default instead of the local graph 
 
-Define these settings via the source files only:
+
+Define these settings in the source code only:
 
 - allow the use of raw html (unsafe) via `$Parsedown->setSafeMode(false);` in the content.php
 - set the Starpage (Home) of perlite via `$index = 'README';` in the helper.php AND  `const homeFile = "README";` in the perlite.js 
@@ -57,7 +60,7 @@ Define these settings via the source files only:
 
 # Perlite Frontend Settings
 
-You can change some settings of the Perlite Frontend, these settings will be stored in your Browser Storage
+You can change some settings of the Perlite frontend, these settings will be stored in your local browser storage
 
 ![image](https://user-images.githubusercontent.com/31564517/215287457-b294bb82-7a6c-4ca7-b014-fd90fe6672c0.png)
 
