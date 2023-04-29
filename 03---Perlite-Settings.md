@@ -64,6 +64,7 @@ You can change some settings of the Perlite frontend, these settings will be sto
 
 ![image](https://user-images.githubusercontent.com/31564517/215287457-b294bb82-7a6c-4ca7-b014-fd90fe6672c0.png)
 
-![image](https://user-images.githubusercontent.com/31564517/215474285-fab4bc34-39c8-432d-b296-9ce56deb1193.png)
+![image](https://user-images.githubusercontent.com/31564517/235321965-d3d6df76-a561-44fc-bad1-410785d6ef2c.png)
+
 
 
