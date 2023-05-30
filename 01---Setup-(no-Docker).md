@@ -25,7 +25,7 @@ to your  `/etc/php/7.4/fpm/pool.d/perlite.conf`
 ## Server Requirements
 
 - NGINX or Apache
-- PHP 7.4 or 8.1
+- PHP 7.4 or 8.X
 
 also make sure you have installed the necessary PHP modules
 
