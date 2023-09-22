@@ -36,7 +36,7 @@ If you have a link, which points to a file in another folder, the link should lo
 <br>
 
 
-# Optional Obsidian Settings
+# Optional Perlite Settings
 
 There are some Perlite specific settings which you can adjust.
 Define these either in your docker-compose file or in your php fpm config file
