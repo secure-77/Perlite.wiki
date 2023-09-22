@@ -36,31 +36,58 @@ If you have a link, which points to a file in another folder, the link should lo
 <br>
 
 
-# Optional (Backend) Settings
+# Optional Obsidian Settings
 
-There are some Perlite specific Settings which you can adjust.
+There are some Perlite specific settings which you can adjust.
+Define these either in your docker-compose file or in your php fpm config file
 
+## NOTES_PATH
+set `NOTES_PATH=Demo`, to define the obsidian vault folder (root path/folder) of you notes, the folder need be a subfolder of Perlite/perlite
 
-Define these either in your docker-compose file or in your php fpm config file or via the source code
+## HIDE_FOLDERS
+set `HIDE_FOLDERS=docs,private,trash`, to exclude (array of) folders to be visible in the left side nav panel. Folders and files starting with a "." (dot) are exclude by default.
 
-- define the starting point (root path/folder) of you notes via the variable `NOTES_PATH` or in the helper.php via `$rootDir`
-- define the excluded folders via the environment variable `HIDE_FOLDERS` or `$hideFolders` in the helper.php (Folders and files starting with a "." (dot) are exclude by default)
-- define if you want to use "simple" or markdown line breaks via `LINE_BREAKS`
-- set `DISABLE_POP_HOVER` = true, if you want to disable the pop up on hover over internal links per default
-- set `SHOW_TOC` = true, if you want to show the table of contents (outline) per default instead of the local graph 
+## LINE_BREAKS
+set `LINE_BREAKS=true`, if you want to use "simple" line breaks instead of markdown line breaks
 
+## ALLOWED_FILE_LINK_TYPES
+set `ALLOWED_FILE_LINK_TYPES=pdf,doc`, (array of) file types you want to allow to be displayed as a direct link in your notes.
 
-Define these settings in the source code only:
+## DISABLE_POP_HOVER
+set `DISABLE_POP_HOVER=true`, to set the default behavior of the pop up on hover over internal links
 
-- allow the use of raw html (unsafe) via `$Parsedown->setSafeMode(false);` in the content.php
-- set the Starpage (Home) of perlite via `$index = 'README';` in the helper.php AND  `const homeFile = "README";` in the perlite.js 
-- change the "about page" via `$about = '.about';` in the helper.php
+## SHOW_TOC
+set `SHOW_TOC=true`, if you want to show the table of contents (outline) per default instead of the local graph 
+
+## HOME_FILE
+set `HOME_FILE=README`, if you want to set your home page to README.md in the vault root directory. This must be a .md file, so you need to define the filename only (without the extension)
+
+## FONT_SIZE
+set `FONT_SIZE=15`, to set the default font size
+
+## HTML_SAFE_MODE
+set `HTML_SAFE_MODE=false`, to allow html in your markdown
+
+## TEMP_PATH
+set `TEMP_PATH=/tmp`, to define the location where the graph temp file will be stored
+
+## Social Media Settings
+set these settings for Social Media Meta Tags
+
+- SITE_TITLE=Demo
+- SITE_TYPE=article
+- SITE_URL=
+- SITE_IMAGE=
+- SITE_DESC=
+- SITE_NAME=
+- SITE_TWITTER=
+
 
 <br>
 
 # Perlite Frontend Settings
 
-You can change some settings of the Perlite frontend, these settings will be stored in your local browser storage
+You can change some settings of the Perlite frontend, these settings will be stored per user in the local browser storage
 
 ![image](https://user-images.githubusercontent.com/31564517/215287457-b294bb82-7a6c-4ca7-b014-fd90fe6672c0.png)
 
