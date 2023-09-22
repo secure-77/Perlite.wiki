@@ -2,7 +2,7 @@
 here you can find some general tips if you have problems to get Perlite running
 
 # Links to other files are not working
-You need to change the default link format from Perlite and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-obsidian-settings)
+You need to change the default link format from Obsidian and after this you need to rebuild your links! Check the [required obsidian options](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-obsidian-settings)
 
 ## Links to my attachments are not working (the image cant be loaded)
 This usually happens if you move a notes file to another location, in this case, unfortunately obsidian does not update the path to your attachment / image, so you need to move your attachment one time to another location to trigger the path update. [see issue](https://github.com/secure-77/Perlite/issues/61)
