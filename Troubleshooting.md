@@ -75,7 +75,7 @@ perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker process 20
 2. If you have some warnings or errors in your output, google them.
 
 # Perlite runs in a (php) timeout
-This can occur if you have a lots of files and links. On the very first page load, Perlite will create a temp file where the linking between the files is stored and used for the graph. If your php engine cant handle this, you can create these temp files by your own via this [python script](https://github.com/secure-77/Perlite/blob/main/perlite/.scripts/create_GraphLinking.py), you need to create the temp files every time the metadata.json has changed.
+This can occur if you have a lots of files and links. See [issue #97](https://github.com/secure-77/Perlite/issues/97) On the very first page load, Perlite will create a temp file where the linking between the files is stored and used for the graph. If your php engine cant handle this, you can create these temp files by your own via this [python script](https://github.com/secure-77/Perlite/blob/main/perlite/.scripts/create_GraphLinking.py), you need to create the temp files every time the metadata.json has changed.
 
 # Nothing of this works, what can I do?
 
