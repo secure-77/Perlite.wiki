@@ -30,6 +30,11 @@ You can adjust your nginx and php settings via the Dockerfiles in the folder web
 ## development
 there is also a development environment available, this will map the perlite/ folder to the container, so you can edit the php files without rebuilding the containers
 ```bash
+docker-compose --file docker-compose-build.yml up -d
+```
+
+there is also a dev docker image with the latest changes of perlite
+```bash
 docker-compose --file docker-compose-dev.yml up -d
 ```
 
