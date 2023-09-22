@@ -11,8 +11,9 @@ This usually happens if you move a notes file to another location, in this case,
 You need an extra plugin to get the metadata.json, check [graph section](https://github.com/secure-77/Perlite/wiki/Graph)
 also make sure the metadata.json resists in the root directory of you vault
 
-# Rebuild and pull the latest images
-sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
+## I can't Update Perlite
+
+Rebuild and pull the latest images, sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
 
 1. stop all Perlite containers
 `docker-compose down`
@@ -23,7 +24,8 @@ sometimes (mainly after a new release) docker compose will not recognize that th
 `run docker-compose build --no-cache`
 4. run `docker-compose up` 
 
-# Check if you can access Perlite from the Host
+# I can't access Perlite
+Check if you can access Perlite from the Host
 1. Check if the port (default 80) is open on you host with `ss -tunlp`, you should see a line like this:
 ```bash
 tcp          LISTEN             0           511          [::]:80             [::]:*
@@ -34,13 +36,11 @@ tcp          LISTEN             0           511          [::]:80             [::
 
 3. if you have choosen another port in the docker-compose file, make sure your browser can access it, chrome and firefox have some default blocking for higher ports, which you need to allow first. [Default blocked ports in chome](https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/net/base/port_util.cc)
 
-
-# Check your Nginx Config
+##Check your Nginx Config, 
 1. make sure there is only the perlite.conf in the Perlite/web/config directory if you build the perlite_web image, you can proof, that there is only one nginx config with `docker exec perlite_web ls -la '/etc/nginx/conf.d'` after the container is running
 2. If you have trouble with your own config, try the provided perlite config first
 
-
-# Check the output for errors
+## Check the output for errors
 
 1. Run `docker-compose up` (without the -d) to see the output on your command line, the output of the first start should look something like this
 ```bash
@@ -73,6 +73,9 @@ perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker processes
 perlite_web  | 2023/01/11 07:50:28 [notice] 1#1: start worker process 20
 ```
 2. If you have some warnings or errors in your output, google them.
+
+# Perlite runs in a (php) timeout
+This can occur if you have a lots of files and links. On the very first page load, Perlite will create a temp file where the linking between the files is stored and used for the graph. If your php engine cant handle this, you can create these temp files by your own via this [python script](https://github.com/secure-77/Perlite/blob/main/perlite/.scripts/create_GraphLinking.py), you need to create the temp files every time the metadata.json has changed.
 
 # Nothing of this works, what can I do?
 
