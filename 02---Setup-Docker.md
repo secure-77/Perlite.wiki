@@ -1,6 +1,9 @@
 # Setup
 
-Adjust the `NOTES_PATH=Demo` in the docker-compose.yml to you vault folder name.
+For the docker setup you need at least the docker-compose.yml and also the [web](https://github.com/secure-77/Perlite/tree/main/web) folder with its contents. Docker-compose will use the latest prebuild perlite image from docker hub (includes the php-fpm engine) and build your own nginx images called perlite_web.
+
+
+Adjust the `NOTES_PATH=Demo` in the docker-compose.yml to you vault folder name and then run
 
 run docker composer
 ```bash
@@ -10,7 +13,6 @@ docker-compose up -d
 - also follow the [required Obsidian Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
 - and [Graph Setup](https://github.com/secure-77/Perlite/wiki/Graph)
 
-docker-compose will use the latest prebuild perlite image from docker hub (includes the php-fpm engine) and build your own nginx images called perlite_web.
 
 If you have any problems to get the latest correct docker image (for example you already pulled the latest tag sometime ago) run this command to delete any older image:
 
