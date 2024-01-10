@@ -17,3 +17,26 @@ Yes, If you want to use raw html you can the following environment variable to f
 
 # Why is only perlite and not also perlite_web on docker hub
 Because perlite_web is just a default Nginx image that is created when you run docker-compose for the first time. The reason why this is not maintained on docker-hub: this way you can always use the latest official Nginx image without having to wait for a new Perlite image from my side.
+
+# Image captions (alt text) and size
+You can use the following syntax to provide both, image alt text and size attributes for your embedded images. See Issue #92
+
+Image with size and description
+`![[docs/Pasted image 202401101247081.png|Description of the image contents|100x100]]`
+will render as
+```html
+<img class="images" width="100" height="100" alt="Description of the image content|" src="Demo/Demo Documents/docs/Pasted image 202401101247081.png">
+```
+Image with description only
+`![[docs/Pasted image 202401101247081.png|Description of the image content]]`
+will render as
+```html
+<img class="images" alt="Description of the image contents" src="Demo/Demo Documents/docs/Pasted image 202401101247081.png">
+```
+Image with size only
+`![[docs/Pasted image 202401101247081.png|100x100]]`
+will render as
+```html
+<img class="images" width="100" height="100" alt="image not found" src="Demo/Demo Documents/docs/Pasted image 202401101247081.png">
+```
+
