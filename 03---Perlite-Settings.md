@@ -1,7 +1,7 @@
 # Required Obsidian Settings
 ## Internal Links
 
-You need to set `Files & Links` in the options from `Shortest path when possible` to either `Relative path to file` 
+You need to set `Files & Links` in the options from `Shortest path when possible` to `Relative path to file` 
 ![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
 
 `Absolute path to file` is also supported but need to be set in the Perlite Settings, check the ABSOLUTE_PATHES setting.
