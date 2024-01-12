@@ -1,24 +1,9 @@
 
 here you can find some general tips if you have problems to get Perlite running
 
-# Links to other files are not working / fix already created links
+# Links to other files are not working
 You need to [change the default link format](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-obsidian-settings)
  from Obsidian and after this you maybe need to rebuild your links!
-
-You can use the [obsidian-link-converter plugin](https://github.com/ozntel/obsidian-link-converter) for this.
-After installation, change the "Converted Link Format" to "Relative Path" in the Plugin options
-
-![image](https://user-images.githubusercontent.com/31564517/216268602-c9c6fef2-e618-4908-a815-f6d25c819851.png)
-
-Then you can use the context menu on you markdown files and choose "All Links to Relative Path"
-
-![image](https://user-images.githubusercontent.com/31564517/216268785-004616bc-d327-438f-8d3a-0013f53190d0.png)
-
-Unfortunately you need to do this one time for every file with internal links
-
-If you have a link, which points to a file in another folder, the link should look something like this
-
-![image](https://user-images.githubusercontent.com/31564517/216269483-6e7d9378-0bbc-473c-b0e1-20109cf58d7a.png)
 
 <br>
 
