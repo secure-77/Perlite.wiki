@@ -1,8 +1,10 @@
 # Required Obsidian Settings
 ## Internal Links
 
-You need to set `Files & Links` in the options from `New link format` to `Relative path to file`
+You need to set `Files & Links` in the options from `Shortest path when possible` to either `Relative path to file` 
 ![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
+
+`Absolute path to file` is also supported but need to be set in the Perlite Settings, check the ABSOLUTE_PATHES setting.
 
 > :warning: This options only applies for new created links, so you need to fix already existing links in your files.
 
@@ -52,6 +54,9 @@ set `LINE_BREAKS=true`, if you want to use "simple" line breaks instead of markd
 
 ## ALLOWED_FILE_LINK_TYPES
 set `ALLOWED_FILE_LINK_TYPES=pdf,doc`, (array of) file types you want to allow to be displayed as a direct link in your notes.
+
+## ABSOLUTE_PATHES
+set `ABSOLUTE_PATHES=true`, to use absolute file paths instead of relative paths for internal links.
 
 ## DISABLE_POP_HOVER
 set `DISABLE_POP_HOVER=true`, to set the default behavior of the pop up on hover over internal links
