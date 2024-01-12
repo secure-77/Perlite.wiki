@@ -4,6 +4,7 @@
 You need to set `Files & Links` in the options from `Shortest path when possible` to `Relative path to file` 
 ![Link Options](https://raw.githubusercontent.com/secure-77/Perlite/main/screenshots/link.png "Link Options")
 
+
 `Absolute path to file` is also supported but need to be set in the Perlite Settings, check the ABSOLUTE_PATHES setting.
 
 > :warning: This options only applies for new created links, so you need to fix already existing links in your files.
@@ -11,16 +12,16 @@ You need to set `Files & Links` in the options from `Shortest path when possible
 
 ### Fix already created links
 You can use the [obsidian-link-converter plugin](https://github.com/ozntel/obsidian-link-converter) for this.
-After installation, change the "Converted Link Format" to "Relative Path" in the Plugin options
+After installation, change the "Converted Link Format" to "Relative Path" or  "Absolute Path" in the Plugin options
 
 ![image](https://user-images.githubusercontent.com/31564517/216268602-c9c6fef2-e618-4908-a815-f6d25c819851.png)
 
-Then you can use the context menu on you markdown files and choose "All Links to Relative Path"
+Then go to the command palette and search for `vault:` and select convert all "Links to Markdown". Confirm the Messagebox and do the same again but this time select "Links to Wiki", this way you can force the plugin to update all your links to the correct format.
+![image](https://github.com/secure-77/Perlite/assets/31564517/ce920dee-43c1-4e45-ad20-b6de67f09a6f)
+
+If you only want to convert Links in specific files you can use the context menu on you markdown file and choose "All Links to Relative Path | Absolute Path"
 
 ![image](https://user-images.githubusercontent.com/31564517/216268785-004616bc-d327-438f-8d3a-0013f53190d0.png)
-
-Unfortunately you need to do this one time for every file with internal links
-
 
 <br>
 
