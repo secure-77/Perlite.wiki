@@ -6,7 +6,9 @@ You need to set `Files & Links` in the options from `Shortest path when possible
 
 `Absolute path to file` is also supported but need to be set in the Perlite Settings, check the ABSOLUTE_PATHES setting.
 
-> :warning: This options only applies for new created links, so you need to fix already existing links in your files.
+> :warning: Obsidian should update your links in the vault automatic after the change however, in any case this wont work you can fix this manually (check the FAQs)
+
+> Obsidian can automatically update internal links in your vault when you rename a file. If you want to be prompted instead, you can disable it under Settings → Files & Links → Automatically update internal links.
 
 <br>
 
@@ -15,28 +17,7 @@ You need to set `Files & Links` in the options from `Shortest path when possible
 for internal links (like to other files or images) only Wikilinks are supported, so make sure that you have turned this option on (default)
 ![image](https://user-images.githubusercontent.com/31564517/226146215-b3253b35-2e4d-4711-9b03-4bc4b638e8d3.png)
 
-
 <br>
-
-## Fix already created links
-
-You can use a [obsidian-link-converter](https://github.com/ozntel/obsidian-link-converter) for this.
-After installation, change the "Converted Link Format" to "Relative Path" in the Plugin options
-
-![image](https://user-images.githubusercontent.com/31564517/216268602-c9c6fef2-e618-4908-a815-f6d25c819851.png)
-
-Then you can use the context menu on you markdown files and choose "All Links to Relative Path"
-
-![image](https://user-images.githubusercontent.com/31564517/216268785-004616bc-d327-438f-8d3a-0013f53190d0.png)
-
-Unfortunately you need to do this one time for every file with internal links
-
-If you have a link, which points to a file in another folder, the link should look something like this
-
-![image](https://user-images.githubusercontent.com/31564517/216269483-6e7d9378-0bbc-473c-b0e1-20109cf58d7a.png)
-
-<br>
-
 
 # Optional Perlite Settings
 
