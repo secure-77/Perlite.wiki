@@ -85,12 +85,12 @@ set these settings for Social Media Meta Tags
 
 ![image](https://github.com/secure-77/Perlite/assets/31564517/af88b050-8faf-45f0-bd7c-190a732c2980)
 
-To enable the custom site view in the top left corner, you need to set a `SITE_LOGO`. For example `SITE_LOGO=logo.svg`. When you set a png or jpg, the logo will be rounded (you can change this in the perlite.css).
+To enable the custom site view in the top left corner, you need to set a `SITE_LOGO`. For example `SITE_LOGO=logo.svg`. When you set a png or jpg, the logo will be rounded (you can change this in the perlite.css). You need to set a relative path to you logo from the perlite folder (where the helper.php is stored)
 
 - The website description below the logo will be used from `SITE_DESC`
 - The link to X will be used from `SITE_TWITTER`.
 - For a Github link you can set `SITE_GITHUB`
-- For a Custom Website link you can set `SITE_HOMEPAGE`. If not set, the the `SITE_URL` will be used.
+- For a custom Website link (the flag icon) you can set `SITE_HOMEPAGE`. If not set, the the `SITE_URL` will be used.
 
 
 
