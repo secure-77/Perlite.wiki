@@ -17,6 +17,7 @@ After installation, change the "Converted Link Format" to "Relative Path" or  "A
 ![image](https://user-images.githubusercontent.com/31564517/216268602-c9c6fef2-e618-4908-a815-f6d25c819851.png)
 
 Then go to the command palette and search for `vault:` and select convert all "Links to Markdown". Confirm the Messagebox and do the same again but this time select "Links to Wiki", this way you can force the plugin to update all your links to the correct format.
+
 ![image](https://github.com/secure-77/Perlite/assets/31564517/ce920dee-43c1-4e45-ad20-b6de67f09a6f)
 
 If you only want to convert Links in specific files you can use the context menu on you markdown file and choose "All Links to Relative Path | Absolute Path"
