@@ -14,7 +14,7 @@ Alternative you can adjust the `$rootDir = 'Demo';` in the helper.php to you vau
 2. follow the [Required Obsidian Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
 3. follow the [Graph Setup](https://github.com/secure-77/Perlite/wiki/Graph)
 
-you can also follow this tutorial for a step by step solution: https://blog.nihilism.network/servers/perlite/
+you can also follow this tutorial for a step by step solution: https://blog.nihilism.network/selfhosting/perlite/index.html
 
 <br>
 
