@@ -1,6 +1,6 @@
 # Setup
 
-For the docker setup you need at least the docker-compose.yml and also the [web](https://github.com/secure-77/Perlite/tree/main/web) folder with its contents. Docker-compose will use the latest prebuild perlite image from docker hub (includes the php-fpm engine) and build your own nginx images called perlite_web.
+For the docker setup you need at least the docker-compose.yml and also the [web](https://github.com/secure-77/Perlite/tree/main/web) folder with its contents. Docker-compose will use the latest prebuild perlite (includes the php-fpm engine) and nginx image from docker hub.
 
 
 Adjust the `NOTES_PATH=Demo` in the docker-compose.yml to you vault folder name and then run
@@ -38,7 +38,7 @@ You can adjust your nginx and php settings via the Dockerfiles in the folder web
 ```
 
 ## development
-there is also a development environment available, this will map the perlite/ folder to the container, so you can edit the php files without rebuilding the containers
+there is also a build environment available, this will map the perlite/ folder to the container, so you can edit the php files without rebuilding the containers
 ```bash
 docker-compose --file docker-compose-build.yml up -d
 ```
@@ -50,7 +50,7 @@ docker-compose --file docker-compose-dev.yml up -d
 
 
 ## Example
-for example use this to mount you local folder `/home/user/myNotes` to your container and set the root folder 
+Mount you local folder `/home/user/myNotes` to your container and set the root folder 
 
 ```yml
 environment:
