@@ -18,6 +18,9 @@ Yes, If you want to use raw html you can set the following environment variable 
 # Why is only perlite and not also perlite_web on docker hub
 Because perlite_web is just a default Nginx image that is created when you run docker-compose for the first time. The reason why this is not maintained on docker-hub: this way you can always use the latest official Nginx image without having to wait for a new Perlite image from my side.
 
+# Are Obsidian extensions supported
+No, custom extensions or plugins like Excalidraw are not supported.
+
 # Image captions (alt text) and size
 You can use the following syntax to provide both, image alt text and size attributes for your embedded images. See Issue #92
 
