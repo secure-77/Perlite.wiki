@@ -10,6 +10,22 @@ run docker composer
 docker-compose up -d
 ```
 
+
+## Example
+Mount you local folder `/home/user/myNotes` to your container and set the root folder, keep in mind that the NOTES_PATH variable should be the same as the mounted volume folder. See also [issue 154](https://github.com/secure-77/Perlite/issues/154#issuecomment-2813811945)
+
+```yml
+environment:
+    - NOTES_PATH=Notes
+    - HIDE_FOLDERS=docs,private,trash
+volumes:
+     - /home/user/myNotes:/var/www/perlite/Notes:ro
+```
+
+if you don't specify any NOTES_PATH, Perlite will take `/var/www/perlite/Demo` as starting point. 
+
+## Update
+
 if you want to update, run
 ```bash
 docker-compose pull
@@ -49,15 +65,3 @@ docker-compose --file docker-compose-dev.yml up -d
 ```
 
 
-## Example
-Mount you local folder `/home/user/myNotes` to your container and set the root folder 
-
-```yml
-environment:
-    - NOTES_PATH=Notes
-    - HIDE_FOLDERS=docs,private,trash
-volumes:
-     - /home/user/myNotes:/var/www/perlite/Notes:ro
-```
-
-if you don't specify any NOTES_PATH, Perlite will take `/var/www/perlite/Demo` as starting point. 
