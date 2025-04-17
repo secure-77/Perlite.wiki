@@ -50,8 +50,8 @@ set `LINE_BREAKS=true`, if you want to use "simple" line breaks instead of markd
 ## ALLOWED_FILE_LINK_TYPES
 set `ALLOWED_FILE_LINK_TYPES=pdf,doc`, (array of) file types you want to allow to be displayed as a direct link in your notes.
 
-## ABSOLUTE_PATHES
-set `ABSOLUTE_PATHES=true`, to use absolute file paths instead of relative paths for internal links.
+## ABSOLUTE_PATHS
+set `ABSOLUTE_PATHS=true`, to use absolute file paths instead of relative paths for internal links.
 
 ## DISABLE_POP_HOVER
 set `DISABLE_POP_HOVER=true`, to set the default behavior of the pop up on hover over internal links
