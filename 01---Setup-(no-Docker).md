@@ -47,20 +47,20 @@ The most important setting is the following:
 this redirects any (file not found) path call to the index.php, which will translate the called path and retrieve the content of the file.
 
 
-if Perlite is not in the webroot directory, for example your URL is something like this `https://myserver.com/perlite` you need to adjust the config to the following:
+if Perlite **is not** in the webroot directory, for example your URL is something like this `https://myserver.com/perlite` you need to adjust the config to the following and also define the path in the settings.php and perlite.js:
 
-
+perlite.conf
 ```conf
     location /perlite {
         try_files $uri $uri/ /perlite/index.php;
     }
 ```
-and also define the path in this two files:
 
 settings.php
 ```php
 $uriPath = "/perlite/";
 ```
+
 .js/perlite.js
 ```js
 var uriPath = '/perlite/'
