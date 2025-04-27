@@ -1,18 +1,17 @@
 # Setup
 
-For the docker setup you need at least the docker-compose.yml and also the [web](https://github.com/secure-77/Perlite/tree/main/web) folder with its contents. Docker-compose will use the latest prebuild perlite (includes the php-fpm engine) and nginx image from docker hub.
+For the docker setup you need at least the docker-compose.yml and also the [web](https://github.com/secure-77/Perlite/tree/main/web) folder with the perlite.conf. Docker-compose will use the latest prebuild perlite (includes the php-fpm engine) and nginx image from docker hub.
 
 
-Adjust the `NOTES_PATH=Demo` in the docker-compose.yml to you vault folder name and then run
+Adjust the `NOTES_PATH=Demo` and the volume in the docker-compose.yml to you vault folder name and then run
 
-run docker composer
 ```bash
 docker-compose up -d
 ```
 
 
 ## Example
-Mount you local folder `/home/user/myNotes` to your container and set the root folder, keep in mind that the NOTES_PATH variable should be the same as the mounted volume folder. See also [issue 154](https://github.com/secure-77/Perlite/issues/154#issuecomment-2813811945)
+Mount you local folder `/home/user/myNotes` to your container and set the root folder, keep in mind that the NOTES_PATH variable should be the same as the mounted volume folder (only the folder name and not the path!). See also [issue 154](https://github.com/secure-77/Perlite/issues/154#issuecomment-2813811945)
 
 ```yml
 environment:
@@ -45,7 +44,7 @@ docker-compose up --force-recreate --build -d
 ```
 
 ## Nginx Config
-You can adjust your nginx and php settings via the Dockerfiles in the folder web. If you want to build your own perlite image you can also find a docker file in the  perlite folder, dont forget to change the docker-compose files to build a own perlite image
+You can adjust your nginx and php settings via the Dockerfiles in the folder web. If you want to build your own perlite image you can also find a docker file in the perlite folder, don't forget to change the docker-compose files to build a own perlite image
 
 ```yml
  perlite:
