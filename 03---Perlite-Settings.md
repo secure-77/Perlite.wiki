@@ -44,6 +44,9 @@ set `NOTES_PATH=Demo`, to define the obsidian vault folder (root path/folder) of
 ## HIDE_FOLDERS
 set `HIDE_FOLDERS=docs,private,trash`, to exclude (array of) folders to be visible in the left side nav panel. Folders and files starting with a "." (dot) are exclude by default.
 
+## HIDDEN_FILE_ACCESS
+set `HIDDEN_FILE_ACCESS=true`, if you want to allow access to markdown files stored in `HIDE_FOLDERS`. Keep in mind that even when this variable is set to false, direct access to any file in this folder must also be denied by the rules of your web server.
+
 ## LINE_BREAKS
 set `LINE_BREAKS=true`, if you want to use "simple" line breaks instead of markdown line breaks
 
