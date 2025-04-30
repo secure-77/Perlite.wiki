@@ -45,6 +45,7 @@ The most important setting is the following:
     }
 ```
 this redirects any (file not found) path call to the index.php, which will translate the called path and retrieve the content of the file.
+If you are using **Apache** as Webserver, please take a look at this issue [Hosting on Apache 2.4](https://github.com/secure-77/Perlite/issues/155).
 
 
 if Perlite **is not** in the webroot directory, for example your URL is something like this `https://myserver.com/perlite` you need to adjust the config to the following and also define the path in the settings.php and perlite.js:
