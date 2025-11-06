@@ -1,5 +1,5 @@
 # Can I use TLS with Perlite
-Yes, there are different ways to do this. One way is to simply add the TLS settings in Nginx config of Perlite. If you use Docker, you can do this in the [perlite.conf](https://github.com/secure-77/Perlite/blob/main/web/config/perlite.conf) (make sure to rebuild the image after changing this file). You also need to adjust the [Dockerfile](https://github.com/secure-77/Perlite/blob/main/web/Dockerfile) to copy your certificates into your image. Another way is to setup a reverse proxy to handle the SSL offloading. 
+Yes, there are different ways to do this. One way is to simply add the TLS settings in Nginx config of Perlite. If you use Docker, you can do this in the [perlite.conf](https://github.com/secure-77/Perlite/blob/main/web/config/perlite.conf) You also need to adjust the docker-compose file to mount your certificates into your container. Another way is to setup a reverse proxy to handle the SSL offloading. 
 Some resources:
 - [TLS in nginx on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04)
 - [certificates for nginx in docker](https://faun.pub/setting-up-ssl-certificates-for-nginx-in-docker-environ-e7eec5ebb418)
