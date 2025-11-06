@@ -15,7 +15,7 @@ This usually happens if you move a notes file to another location, in this case,
 You need an extra plugin to get the metadata.json, check [graph section](https://github.com/secure-77/Perlite/wiki/Graph)
 also make sure the metadata.json resists in the root directory of you vault
 
-## I can't Update Perlite
+## I can't update Perlite
 
 Rebuild and pull the latest images, sometimes (mainly after a new release) docker compose will not recognize that there is a new image on docker hub and so you need to delete your local image first to force docker to pull it again from docker hub
 
@@ -27,6 +27,9 @@ Rebuild and pull the latest images, sometimes (mainly after a new release) docke
 3. build the images without cache
 `run docker-compose build --no-cache`
 4. run `docker-compose up` 
+
+# I can't see my content
+The Perlite frontend is visible but I can't access any of my vault files. This happens usually when docker is used and the container can't access your vault. You can fix this by changing either the user for the container (via the compose file) or giving this user read permissions to your vault, see: https://stackoverflow.com/a/40510068
 
 # I can't access Perlite
 Check if you can access Perlite from the Host
