@@ -49,10 +49,10 @@ If you are using **Apache** as Webserver, please take a look at this issue [Host
 You can also force the redirect via a [.htaccess file](https://github.com/secure-77/Perlite/issues/161).
 
 
-if Perlite **is not** in the webroot directory, for example your URL is something like this `https://myserver.com/perlite` you need to adjust the config to the following and also define the path in the settings.php and perlite.js:
+if Perlite **is not** in the webroot directory you need to adjust the config to the following and also define the path in the settings.php and perlite.js:
 
 perlite.conf
-```conf
+```nginx
     location /perlite {
         try_files $uri $uri/ /perlite/index.php;
     }
