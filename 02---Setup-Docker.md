@@ -44,16 +44,11 @@ docker-compose up --force-recreate --build -d
 ```
 
 ## Nginx Config
-You can adjust your nginx and php settings via the Dockerfiles in the folder web. If you want to build your own perlite image you can also find a docker file in the perlite folder, don't forget to change the docker-compose files to build a own perlite image
+You can adjust your nginx settings via the perlite.conf in the folder web/config. 
 
-```yml
- perlite:
-    build:
-        context: ./perlite
-```
 
 ## development
-there is also a build environment available, this will map the perlite/ folder to the container, so you can edit the php files without rebuilding the containers
+there is also a build environment available, this will map the perlite/ folder to the container, so you can edit the php, css and js files without rebuilding the image
 ```bash
 docker-compose --file docker-compose-build.yml up -d
 ```
