@@ -85,7 +85,6 @@ follow the [Graph Setup](https://github.com/secure-77/Perlite/wiki/Graph) to get
 - NGINX or Apache
 - PHP 7.4 or 8.X
 
-also make sure you have installed the necessary PHP modules **yaml_parse** for the metadata (apt install php-yaml)
 
 
 <br>
