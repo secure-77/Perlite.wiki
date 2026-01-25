@@ -6,7 +6,7 @@ For the docker setup you need at least the docker-compose.yml and also the [web]
 Adjust the `NOTES_PATH=Demo` and the volume in the docker-compose.yml to you vault folder name and then run
 
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
 
 
@@ -27,7 +27,7 @@ if you don't specify any NOTES_PATH, Perlite will take `/var/www/perlite/Demo` a
 
 if you want to update, run
 ```bash
-docker-compose pull
+docker compose pull
 ```
 
 - also follow the [required Obsidian Settings](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
@@ -39,8 +39,8 @@ If you have any problems to get the latest correct docker image (for example you
 ```bash
 docker container rm perlite
 docker image rm sec77/perlite:latest
-docker-compose pull
-docker-compose up --force-recreate --build -d
+docker compose pull
+docker compose up --force-recreate --build -d
 ```
 
 ## Nginx Config
@@ -50,12 +50,12 @@ You can adjust your nginx settings via the perlite.conf in the folder web/config
 ## development
 there is also a build environment available, this will map the perlite/ folder to the container, so you can edit the php, css and js files without rebuilding the image
 ```bash
-docker-compose --file docker-compose-build.yml up -d
+docker compose --file docker-compose-build.yml up -d
 ```
 
 there is also a dev docker image with the latest changes of perlite
 ```bash
-docker-compose --file docker-compose-dev.yml up -d
+docker compose --file docker-compose-dev.yml up -d
 ```
 
 
