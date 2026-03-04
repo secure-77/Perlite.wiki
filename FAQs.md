@@ -5,12 +5,15 @@ Some resources:
 - [certificates for nginx in docker](https://faun.pub/setting-up-ssl-certificates-for-nginx-in-docker-environ-e7eec5ebb418)
 
 # Can I password protect Perlite
-Yes, but this need to be done by your webserver (nginx). for example you can use Basic Authentication or Mutal (Client Certificate) Authentication.
+Yes, but this need to be done by a third party service:
+- [Perlite Access Control via Authentik](https://secure77.de/perlite-access-control-via-authentik/)
+
+or your webserver (nginx). for example you can use Basic Authentication or Mutal (Client Certificate) Authentication.
 - [http basic authentication](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/)
 - [mutual ssl over nginx](https://medium.com/@joelvivek/mutual-ssl-over-nginx-e45cab2e89e2)
 
 # Can I (password) protect specific files or folders in Perlite
-No, at the moment there is no file or folder specific protection implemented in Perlite.
+No, at the moment there is no file or folder specific protection implemented in Perlit but you can use authentik with some restrictions [Perlite Document Control via Authentik](https://secure77.de/perlite-access-control-via-authentik/#document-control)
 
 # Can I use plain HTML in Perlite
 Yes, If you want to use raw html you can set the following environment variable to false [HTML_SAFE_MODE](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#html_safe_mode)
