@@ -41,14 +41,23 @@ Define these either in your docker-compose file or in your php fpm config file
 ## NOTES_PATH
 set `NOTES_PATH=Demo`, to define the obsidian vault folder (root path/folder) of you notes, the folder need be a subfolder of Perlite/perlite
 
+## URI_PATH
+set `URI_PATH=/`, change this only if Perlite is not hosted or accessible via the root path.
+
 ## HIDE_FOLDERS
 set `HIDE_FOLDERS=docs,private,trash`, to exclude (array of) folders to be visible in the left side nav panel. Folders and files starting with a "." (dot) are exclude by default.
 
 ## HIDDEN_FILE_ACCESS
 set `HIDDEN_FILE_ACCESS=true`, if you want to allow access to markdown files stored in `HIDE_FOLDERS`. Keep in mind that even when this variable is set to false, direct access to any file in this folder must also be denied by the rules of your web server.
 
+## NICE_LINKS
+set `NICE_LINKS=true`, the show the filename only without the path for internal links.
+
+## HIGHLIGHTJS_LANGS
+set `HIGHLIGHTJS_LANGS=powershell,x86asm`, (array of) to add additional [highlightjs languages](https://highlightjs.readthedocs.io/en/latest/supported-languages.html).
+
 ## LINE_BREAKS
-set `LINE_BREAKS=true`, if you want to use "simple" line breaks instead of markdown line breaks
+set `LINE_BREAKS=true`, if you want to use "simple" line breaks instead of markdown line breaks.
 
 ## ALLOWED_FILE_LINK_TYPES
 set `ALLOWED_FILE_LINK_TYPES=pdf,doc`, (array of) file types you want to allow to be displayed as a direct link in your notes.
@@ -60,7 +69,13 @@ set `ABSOLUTE_PATHS=true`, to use absolute file paths instead of relative paths 
 set `DISABLE_POP_HOVER=true`, to set the default behavior of the pop up on hover over internal links
 
 ## SHOW_TOC
-set `SHOW_TOC=true`, if you want to show the table of contents (outline) per default instead of the local graph 
+set `SHOW_TOC=true`, if you want to show the table of contents (outline) per default instead of the local graph
+
+## SHOW_LOCAL_GRAPH
+set `SHOW_LOCAL_GRAPH=false`, if you want to disable the local graph.
+
+## ZETTELKASTEN_FILENAMES_ENABLED
+set `ZETTELKASTEN_FILENAMES_ENABLED=true`, enable ZETTELKASTEN formatted filenames. Be aware that this setting has a huge performance impact to the app and your server I/O. Every time the menu is loaded (which happens with every request) ALL files are reread to obtain the title / headline.
 
 ## HOME_FILE
 set `HOME_FILE=README`, if you want to set your home page to README.md in the vault root directory. This must be a .md file, so you need to define the filename only (without the extension)
@@ -73,6 +88,8 @@ set `HTML_SAFE_MODE=false`, to allow html in your markdown
 
 ## TEMP_PATH
 set `TEMP_PATH=/tmp`, to define the location where the graph temp file will be stored
+
+
 
 ## Social Media Settings
 set these settings for Social Media Meta Tags
